@@ -1,0 +1,629 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "name_tr": "Mecnun",
+    "meaning_upright": "Yeni başlangıçlar, masumiyet, macera ve inanç.",
+    "meaning_reversed": "Pervasızlık, risk, saflık ve dikkatsizlik.",
+    "image": "assets/images/the_fool.png"
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "name_tr": "Büyücü",
+    "meaning_upright": "İrade, beceri, yaratıcılık ve eyleme geçme gücü.",
+    "meaning_reversed": "Manipülasyon, zayıf planlama, açığa çıkmamış potansiyel.",
+    "image": "assets/images/the_magician.png"
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "name_tr": "Azize",
+    "meaning_upright": "Sezgi, gizem, bilinçaltı güçleri ve içsel bilgi.",
+    "meaning_reversed": "Sırlar, yüzeysellik, sezgilerden kopukluk.",
+    "image": "assets/images/the_high_priestess.png"
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "name_tr": "İmparatoriçe",
+    "meaning_upright": "Bereket, annelik, doğa, yaratıcılık ve şefkat.",
+    "meaning_reversed": "Yaratıcı blokaj, bağımlılık, aşırı korumacılık.",
+    "image": "assets/images/the_empress.png"
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "name_tr": "İmparator",
+    "meaning_upright": "Otorite, yapılar, düzen ve babalık figürü.",
+    "meaning_reversed": "Tiranlık, katılık, disiplinsizlik, kontrol kaybı.",
+    "image": "assets/images/the_emperor.jpg"
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "name_tr": "Aziz",
+    "meaning_upright": "Gelenek, ruhsal rehberlik, inanç ve eğitim.",
+    "meaning_reversed": "İsyan, kısıtlayıcı kurallar, yeni yollar arayışı.",
+    "image": "assets/images/the_hierophant.jpg"
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "name_tr": "Aşıklar",
+    "meaning_upright": "Aşk, uyum, ilişkiler ve önemli seçimler.",
+    "meaning_reversed": "İlişkide dengesizlik, değer çatışması, kararsızlık.",
+    "image": "assets/images/the_lovers.jpg"
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "name_tr": "Araba",
+    "meaning_upright": "Zafer, irade gücü, kararlılık ve disiplin.",
+    "meaning_reversed": "Kontrol kaybı, saldırganlık, yönsüzlük.",
+    "image": "assets/images/the_chariot.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "name_tr": "Güç",
+    "meaning_upright": "Cesaret, sabır, şefkat ve içsel güç.",
+    "meaning_reversed": "Kendine güvensizlik, ham enerji, korku.",
+    "image": "assets/images/strength.jpg"
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "name_tr": "Ermiş",
+    "meaning_upright": "İç gözlem, yalnızlık, rehberlik ve arayış.",
+    "meaning_reversed": "İzolasyon, yalnızlık korkusu, dar görüşlülük.",
+    "image": "assets/images/the_hermit.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "name_tr": "Kader Çarkı",
+    "meaning_upright": "Şans, dönüm noktası, kader ve döngüler.",
+    "meaning_reversed": "Kötü şans, direnç, kontrol edilemeyen değişim.",
+    "image": "assets/images/wheel_of_fortune.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "name_tr": "Adalet",
+    "meaning_upright": "Adalet, doğruluk, karma ve sebep-sonuç.",
+    "meaning_reversed": "Haksızlık, dürüst olmama, sorumluluktan kaçma.",
+    "image": "assets/images/justice.jpg"
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "name_tr": "Asılan Adam",
+    "meaning_upright": "Durgunluk, fedakarlık, yeni bakış açısı.",
+    "meaning_reversed": "Gecikme, kararsızlık, boşuna fedakarlık.",
+    "image": "assets/images/the_hanged_man.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "name_tr": "Ölüm",
+    "meaning_upright": "Sonlar, dönüşüm, değişim ve yeni bir başlangıç.",
+    "meaning_reversed": "Değişime direnç, durgunluk, zorlu geçişler.",
+    "image": "assets/images/death.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "name_tr": "Denge",
+    "meaning_upright": "Denge, sabır, ölçülülük ve huzur.",
+    "meaning_reversed": "Dengesizlik, aşırılık, uyumsuzluk.",
+    "image": "assets/images/temperance.jpg"
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "name_tr": "Şeytan",
+    "meaning_upright": "Bağımlılık, materyalizm, kısıtlanma.",
+    "meaning_reversed": "Özgürleşme, farkındalık, bağları koparma.",
+    "image": "assets/images/the_devil.jpg"
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "name_tr": "Yıkılan Kule",
+    "meaning_upright": "Ani değişim, kaos, aydınlanma, yıkım.",
+    "meaning_reversed": "Felaketten kaçınma, korku, değişime direnç.",
+    "image": "assets/images/the_tower.jpg"
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "name_tr": "Yıldız",
+    "meaning_upright": "Umut, ilham, yenilenme ve dinginlik.",
+    "meaning_reversed": "Umutsuzluk, güvensizlik, ilhamsızlık.",
+    "image": "assets/images/the_star.jpg"
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "name_tr": "Ay",
+    "meaning_upright": "İllüzyon, korku, kaygı, bilinçaltı.",
+    "meaning_reversed": "Korkuların aşılması, netlik, kafa karışıklığı.",
+    "image": "assets/images/the_moon.jpg"
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "name_tr": "Güneş",
+    "meaning_upright": "Başarı, neşe, canlılık ve aydınlık.",
+    "meaning_reversed": "Geçici moral bozukluğu, aşırı özgüven.",
+    "image": "assets/images/the_sun.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "name_tr": "Mahkeme",
+    "meaning_upright": "Yüzleşme, uyanış, karar verme ve arınma.",
+    "meaning_reversed": "Kendini suçlama, şüphe, gecikmiş karar.",
+    "image": "assets/images/judgement.jpg"
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "name_tr": "Dünya",
+    "meaning_upright": "Tamamlanma, başarı, seyahat ve bütünlük.",
+    "meaning_reversed": "Yarım kalan işler, gecikme, vizyon eksikliği.",
+    "image": "assets/images/the_world.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Ace of Wands",
+    "name_tr": "Asa Ası",
+    "meaning_upright": "Yeni fikir, enerji, tutku.",
+    "meaning_reversed": "Gecikme, motivasyon kaybı.",
+    "image": "assets/images/ace_of_wands.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Two of Wands",
+    "name_tr": "Asa İkilisi",
+    "meaning_upright": "Planlama, gelecek kararlar.",
+    "meaning_reversed": "Korku, yetersiz planlama.",
+    "image": "assets/images/two_of_wands.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Three of Wands",
+    "name_tr": "Asa Üçlüsü",
+    "meaning_upright": "Genişleme, ilerleme, fırsat.",
+    "meaning_reversed": "Engeller, vizyon eksikliği.",
+    "image": "assets/images/three_of_wands.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Four of Wands",
+    "name_tr": "Asa Dörtlüsü",
+    "meaning_upright": "Kutlama, uyum, yuva.",
+    "meaning_reversed": "Aile içi huzursuzluk, gecikme.",
+    "image": "assets/images/four_of_wands.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Five of Wands",
+    "name_tr": "Asa Beşlisi",
+    "meaning_upright": "Rekabet, çatışma, mücadele.",
+    "meaning_reversed": "Uzlaşma, karmaşadan çıkış.",
+    "image": "assets/images/five_of_wands.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Six of Wands",
+    "name_tr": "Asa Altılısı",
+    "meaning_upright": "Zafer, takdir, başarı.",
+    "meaning_reversed": "Eleştiri, yenilgi duygusu.",
+    "image": "assets/images/six_of_wands.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Seven of Wands",
+    "name_tr": "Asa Yedilisi",
+    "meaning_upright": "Savunma, azim, koruma.",
+    "meaning_reversed": "Vazgeçme, baskı altında kalma.",
+    "image": "assets/images/seven_of_wands.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Eight of Wands",
+    "name_tr": "Asa Sekizlisi",
+    "meaning_upright": "Hız, eylem, haber.",
+    "meaning_reversed": "Gecikme, kontrolsüzlük.",
+    "image": "assets/images/eight_of_wands.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Nine of Wands",
+    "name_tr": "Asa Dokuzlusu",
+    "meaning_upright": "Dayanıklılık, son bir gayret.",
+    "meaning_reversed": "Yorgunluk, savunmasızlık.",
+    "image": "assets/images/nine_of_wands.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Ten of Wands",
+    "name_tr": "Asa Onlusu",
+    "meaning_upright": "Yük, sorumluluk, ağır işler.",
+    "meaning_reversed": "Yükten kurtulma, çöküş.",
+    "image": "assets/images/ten_of_wands.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Page of Wands",
+    "name_tr": "Asa Prensi",
+    "meaning_upright": "Macera, haber, coşku.",
+    "meaning_reversed": "Kötü haber, sabırsızlık.",
+    "image": "assets/images/page_of_wands.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Knight of Wands",
+    "name_tr": "Asa Şövalyesi",
+    "meaning_upright": "Eylem, tutku, hız.",
+    "meaning_reversed": "Acelecilik, öfke.",
+    "image": "assets/images/knight_of_wands.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Queen of Wands",
+    "name_tr": "Asa Kraliçesi",
+    "meaning_upright": "Özgüven, sosyal güç.",
+    "meaning_reversed": "Kıskançlık, egoist tavır.",
+    "image": "assets/images/queen_of_wands.jpg"
+  },
+  {
+    "id": 35,
+    "name": "King of Wands",
+    "name_tr": "Asa Kralı",
+    "meaning_upright": "Liderlik, girişimci ruh.",
+    "meaning_reversed": "Zulüm, sabırsızlık.",
+    "image": "assets/images/king_of_wands.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Ace of Cups",
+    "name_tr": "Kupa Ası",
+    "meaning_upright": "Yeni aşk, derin duygular.",
+    "meaning_reversed": "Duygusal tıkanıklık.",
+    "image": "assets/images/ace_of_cups.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Two of Cups",
+    "name_tr": "Kupa İkilisi",
+    "meaning_upright": "Ortaklık, çekim, bağ.",
+    "meaning_reversed": "Ayrılık, uyumsuzluk.",
+    "image": "assets/images/two_of_cups.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Three of Cups",
+    "name_tr": "Kupa Üçlüsü",
+    "meaning_upright": "Kutlama, dostluk.",
+    "meaning_reversed": "Üçüncü kişiler, aşırılık.",
+    "image": "assets/images/three_of_cups.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Four of Cups",
+    "name_tr": "Kupa Dörtlüsü",
+    "meaning_upright": "İlgisizlik, içe çekilme.",
+    "meaning_reversed": "Yeni farkındalık, kabul.",
+    "image": "assets/images/four_of_cups.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Five of Cups",
+    "name_tr": "Kupa Beşlisi",
+    "meaning_upright": "Kayıp, pişmanlık, yas.",
+    "meaning_reversed": "Kabullenme, iyileşme.",
+    "image": "assets/images/five_of_cups.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Six of Cups",
+    "name_tr": "Kupa Altılısı",
+    "meaning_upright": "Nostalji, geçmiş, masumiyet.",
+    "meaning_reversed": "Geçmişe takılı kalma.",
+    "image": "assets/images/six_of_cups.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Seven of Cups",
+    "name_tr": "Kupa Yedilisi",
+    "meaning_upright": "Seçenek çokluğu, hayal dünyası.",
+    "meaning_reversed": "Gerçeklerle yüzleşme.",
+    "image": "assets/images/seven_of_cups.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Eight of Cups",
+    "name_tr": "Kupa Sekizlisi",
+    "meaning_upright": "Sırtını dönme, arayış.",
+    "meaning_reversed": "Korkup geri dönme.",
+    "image": "assets/images/eight_of_cups.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Nine of Cups",
+    "name_tr": "Kupa Dokuzlusu",
+    "meaning_upright": "Dileklerin kabulü, tatmin.",
+    "meaning_reversed": "Doyumsuzluk, yüzeysellik.",
+    "image": "assets/images/nine_of_cups.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Ten of Cups",
+    "name_tr": "Kupa Onlusu",
+    "meaning_upright": "Mutlu aile, huzur.",
+    "meaning_reversed": "Ailevi sorunlar.",
+    "image": "assets/images/ten_of_cups.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Page of Cups",
+    "name_tr": "Kupa Prensi",
+    "meaning_upright": "Duygusal haber, yaratıcılık.",
+    "meaning_reversed": "Hayalperestlik, duygusal toy.",
+    "image": "assets/images/page_of_cups.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Knight of Cups",
+    "name_tr": "Kupa Şövalyesi",
+    "meaning_upright": "Romantizm, teklif.",
+    "meaning_reversed": "Duygusal dengesizlik.",
+    "image": "assets/images/knight_of_cups.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Queen of Cups",
+    "name_tr": "Kupa Kraliçesi",
+    "meaning_upright": "Şefkat, sezgi.",
+    "meaning_reversed": "Aşırı hassasiyet.",
+    "image": "assets/images/queen_of_cups.jpg"
+  },
+  {
+    "id": 49,
+    "name": "King of Cups",
+    "name_tr": "Kupa Kralı",
+    "meaning_upright": "Dengeli duygular, bilgelik.",
+    "meaning_reversed": "Duygusal soğukluk.",
+    "image": "assets/images/king_of_cups.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Ace of Swords",
+    "name_tr": "Kılıç Ası",
+    "meaning_upright": "Zihinsel netlik, zafer.",
+    "meaning_reversed": "Kafa karışıklığı.",
+    "image": "assets/images/ace_of_swords.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Two of Swords",
+    "name_tr": "Kılıç İkilisi",
+    "meaning_upright": "Kararsızlık, çıkmaz.",
+    "meaning_reversed": "Karar verme zorunluluğu.",
+    "image": "assets/images/two_of_swords.jpg"
+  },
+  {
+    "id": 52,
+    "name": "Three of Swords",
+    "name_tr": "Kılıç Üçlüsü",
+    "meaning_upright": "Kalp kırıklığı, keder.",
+    "meaning_reversed": "İyileşme, affetme.",
+    "image": "assets/images/three_of_swords.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Four of Swords",
+    "name_tr": "Kılıç Dörtlüsü",
+    "meaning_upright": "Dinlenme, meditasyon.",
+    "meaning_reversed": "Tükenmişlik, harekete geçme.",
+    "image": "assets/images/four_of_swords.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Five of Swords",
+    "name_tr": "Kılıç Beşlisi",
+    "meaning_upright": "Kayıplı zafer, çatışma.",
+    "meaning_reversed": "Uzlaşma, kin tutma.",
+    "image": "assets/images/five_of_swords.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Six of Swords",
+    "name_tr": "Kılıç Altılısı",
+    "meaning_upright": "Geçiş, uzaklaşma, huzur.",
+    "meaning_reversed": "İlerleyememe, direnç.",
+    "image": "assets/images/six_of_swords.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Seven of Swords",
+    "name_tr": "Kılıç Yedilisi",
+    "meaning_upright": "Strateji, gizlilik.",
+    "meaning_reversed": "Yüzleşme, itiraf.",
+    "image": "assets/images/seven_of_swords.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Eight of Swords",
+    "name_tr": "Kılıç Sekizlisi",
+    "meaning_upright": "Kapana kısılmışlık.",
+    "meaning_reversed": "Kurtuluş, farkındalık.",
+    "image": "assets/images/eight_of_swords.jpg"
+  },
+  {
+    "id": 58,
+    "name": "Nine of Swords",
+    "name_tr": "Kılıç Dokuzlusu",
+    "meaning_upright": "Uykusuzluk, kabuslar.",
+    "meaning_reversed": "Umut, kaygının azalması.",
+    "image": "assets/images/nine_of_swords.jpg"
+  },
+  {
+    "id": 59,
+    "name": "Ten of Swords",
+    "name_tr": "Kılıç Onlusu",
+    "meaning_upright": "Dibe vurma, acı son.",
+    "meaning_reversed": "Yeniden doğuş, diriliş.",
+    "image": "assets/images/ten_of_swords.jpg"
+  },
+  {
+    "id": 60,
+    "name": "Page of Swords",
+    "name_tr": "Kılıç Prensi",
+    "meaning_upright": "Merak, zihinsel atak.",
+    "meaning_reversed": "Dedikodu, acele karar.",
+    "image": "assets/images/page_of_swords.jpg"
+  },
+  {
+    "id": 61,
+    "name": "Knight of Swords",
+    "name_tr": "Kılıç Şövalyesi",
+    "meaning_upright": "Hız, kararlılık, mantık.",
+    "meaning_reversed": "Asilik, dikkatsizlik.",
+    "image": "assets/images/knight_of_swords.jpg"
+  },
+  {
+    "id": 62,
+    "name": "Queen of Swords",
+    "name_tr": "Kılıç Kraliçesi",
+    "meaning_upright": "Objektiflik, keskin zeka.",
+    "meaning_reversed": "Zulüm, duygusuzluk.",
+    "image": "assets/images/queen_of_swords.jpg"
+  },
+  {
+    "id": 63,
+    "name": "King of Swords",
+    "name_tr": "Kılıç Kralı",
+    "meaning_upright": "Otorite, dürüstlük, akıl.",
+    "meaning_reversed": "Manipülasyon, sertlik.",
+    "image": "assets/images/king_of_swords.png"
+  },
+  {
+    "id": 64,
+    "name": "Ace of Pentacles",
+    "name_tr": "Tılsım Ası",
+    "meaning_upright": "Maddi fırsat, bolluk.",
+    "meaning_reversed": "Para kaybı, kaçan fırsat.",
+    "image": "assets/images/ace_of_pentacles.jpg"
+  },
+  {
+    "id": 65,
+    "name": "Two of Pentacles",
+    "name_tr": "Tılsım İkilisi",
+    "meaning_upright": "Denge, adaptasyon.",
+    "meaning_reversed": "Dengesizlik, kargaşa.",
+    "image": "assets/images/two_of_pentacles.jpg"
+  },
+  {
+    "id": 66,
+    "name": "Three of Pentacles",
+    "name_tr": "Tılsım Üçlüsü",
+    "meaning_upright": "İşbirliği, ustalık.",
+    "meaning_reversed": "Uyumsuzluk, vasatlık.",
+    "image": "assets/images/three_of_pentacles.jpg"
+  },
+  {
+    "id": 67,
+    "name": "Four of Pentacles",
+    "name_tr": "Tılsım Dörtlüsü",
+    "meaning_upright": "Tutumlu olma, güvenlik.",
+    "meaning_reversed": "Açgözlülük, tutuculuk.",
+    "image": "assets/images/four_of_pentacles.jpg"
+  },
+  {
+    "id": 68,
+    "name": "Five of Pentacles",
+    "name_tr": "Tılsım Beşlisi",
+    "meaning_upright": "Maddi zorluk, dışlanma.",
+    "meaning_reversed": "İyileşme, yardım alma.",
+    "image": "assets/images/five_of_pentacles.jpg"
+  },
+  {
+    "id": 69,
+    "name": "Six of Pentacles",
+    "name_tr": "Tılsım Altılısı",
+    "meaning_upright": "Cömertlik, paylaşım.",
+    "meaning_reversed": "Borç, bencillik.",
+    "image": "assets/images/six_of_pentacles.jpg"
+  },
+  {
+    "id": 70,
+    "name": "Seven of Pentacles",
+    "name_tr": "Tılsım Yedilisi",
+    "meaning_upright": "Sabır, hasat, yatırımlar.",
+    "meaning_reversed": "Emek kaybı, sabırsızlık.",
+    "image": "assets/images/seven_of_pentacles.jpg"
+  },
+  {
+    "id": 71,
+    "name": "Eight of Pentacles",
+    "name_tr": "Tılsım Sekizlisi",
+    "meaning_upright": "Çalışkanlık, eğitim.",
+    "meaning_reversed": "Üşengeçlik, dikkatsizlik.",
+    "image": "assets/images/eight_of_pentacles.jpg"
+  },
+  {
+    "id": 72,
+    "name": "Nine of Pentacles",
+    "name_tr": "Tılsım Dokuzlusu",
+    "meaning_upright": "Lüks, bağımsızlık.",
+    "meaning_reversed": "Aşırı harcama, yalnızlık.",
+    "image": "assets/images/nine_of_pentacles.jpg"
+  },
+  {
+    "id": 73,
+    "name": "Ten of Pentacles",
+    "name_tr": "Tılsım Onlusu",
+    "meaning_upright": "Miras, aile refahı.",
+    "meaning_reversed": "Maddi kayıp, aile kavgası.",
+    "image": "assets/images/ten_of_pentacles.jpg"
+  },
+  {
+    "id": 74,
+    "name": "Page of Pentacles",
+    "name_tr": "Tılsım Prensi",
+    "meaning_upright": "Öğrenme, fırsat kapısı.",
+    "meaning_reversed": "Plansızlık, hayalperest.",
+    "image": "assets/images/page_of_pentacles.jpg"
+  },
+  {
+    "id": 75,
+    "name": "Knight of Pentacles",
+    "name_tr": "Tılsım Şövalyesi",
+    "meaning_upright": "Pratiklik, rutin, sadakat.",
+    "meaning_reversed": "Tembellik, inatçılık.",
+    "image": "assets/images/knight_of_pentacles.jpg"
+  },
+  {
+    "id": 76,
+    "name": "Queen of Pentacles",
+    "name_tr": "Tılsım Kraliçesi",
+    "meaning_upright": "Pratik annelik, bereket.",
+    "meaning_reversed": "Dengesiz ev hayatı.",
+    "image": "assets/images/queen_of_pentacles.jpg"
+  },
+  {
+    "id": 77,
+    "name": "King of Pentacles",
+    "name_tr": "Tılsım Kralı",
+    "meaning_upright": "Zenginlik, iş dünyası.",
+    "meaning_reversed": "Açgözlülük, yolsuzluk.",
+    "image": "assets/images/king_of_pentacles.jpg"
+  }
+]
+
+
+

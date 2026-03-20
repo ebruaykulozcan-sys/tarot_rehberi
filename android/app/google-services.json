@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "613697625861",
+    "project_id": "arcana-tarot-99d97",
+    "storage_bucket": "arcana-tarot-99d97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613697625861:android:fa714a3840c7d9295a616c",
+        "android_client_info": {
+          "package_name": "com.creatoradmin.arcanatarot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtGnoNV80P5JZp8CEqrKQX7CVeg2qdeB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

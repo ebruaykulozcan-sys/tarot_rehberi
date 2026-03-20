@@ -1,0 +1,12 @@
+Analyzing main.dart...
+
+  error - main.dart:1446:37 - Expected to find ']'. - expected_token
+  error - main.dart:1542:32 - The class 'EdgeInsets' doesn't have a constant constructor 'top'. Try calling a different constructor. - const_with_undefined_constructor
+warning - main.dart:1416:16 - The value of the local variable 'nameStr' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - main.dart:1599:8 - The value of the field '_isAvailable' isn't used. Try removing the field, or using it. - unused_field
+warning - main.dart:1600:24 - The value of the field '_products' isn't used. Try removing the field, or using it. - unused_field
+warning - main.dart:1940:7 - The declaration '_SimulatedGooglePlaySheet' isn't referenced. Try removing the declaration of '_SimulatedGooglePlaySheet'. - unused_element
+   info - main.dart:1655:25 - The local variable '_ids' starts with an underscore. Try renaming the variable to not start with an underscore. - no_leading_underscores_for_local_identifiers
+   info - main.dart:1923:10 - The variable name '_ReviewItem' isn't a lowerCamelCase identifier. Try changing the name to follow the lowerCamelCase style. - non_constant_identifier_names
+
+8 issues found.
